@@ -16,11 +16,11 @@
 
 ## 功能地图
 
-<img src="assets/features.svg" alt="功能地图" width="100%">
+<img src="assets/features.png" alt="功能地图" width="100%">
 
 ## 产品架构
 
-<img src="assets/architecture.svg" alt="产品架构" width="100%">
+<img src="assets/architecture.png" alt="产品架构" width="100%">
 
 现在门户里挂着十几个应用，包括 BI、[创意中台](https://github.com/chenminghuan-cn/creative-hub)、[直播中台](https://github.com/chenminghuan-cn/live-ops-hub)、用户运营、业财、渠道，还有后来接进来的 AI 工具和 Agent 云平台 [pi-cloud](https://github.com/chenminghuan-cn/pi-cloud)。
 
